@@ -1,0 +1,68 @@
+<svg width="420" height="900" viewBox="0 0 420 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="900" rx="40" fill="#111816"/>
+  <rect x="18" y="18" width="384" height="864" rx="32" fill="#F7F8F5"/>
+
+  <rect x="160" y="34" width="100" height="8" rx="4" fill="#111816" opacity="0.25"/>
+
+  <text x="42" y="82" fill="#16211E" font-family="Arial, sans-serif" font-size="30" font-weight="800">DailyCare</text>
+  <text x="42" y="108" fill="#64716C" font-family="Arial, sans-serif" font-size="14">Service, filter, and daily usage reminders</text>
+  <circle cx="356" cy="82" r="24" fill="#CBE8E2"/>
+  <path d="M356 68c-6 0-10 4-10 10v8l-4 6h28l-4-6v-8c0-6-4-10-10-10Z" fill="#0B625A"/>
+  <circle cx="356" cy="96" r="4" fill="#0B625A"/>
+
+  <rect x="42" y="132" width="336" height="86" rx="8" fill="white" stroke="#E2E6DC"/>
+  <rect x="58" y="154" width="42" height="42" rx="8" fill="#C44536" opacity="0.12"/>
+  <path d="M79 158l19 34H60l19-34Z" fill="#C44536"/>
+  <text x="116" y="171" fill="#16211E" font-family="Arial, sans-serif" font-size="26" font-weight="800">1</text>
+  <text x="116" y="194" fill="#64716C" font-family="Arial, sans-serif" font-size="14">Overdue</text>
+
+  <rect x="42" y="230" width="336" height="86" rx="8" fill="white" stroke="#E2E6DC"/>
+  <rect x="58" y="252" width="42" height="42" rx="8" fill="#16796F" opacity="0.12"/>
+  <rect x="66" y="260" width="26" height="26" rx="4" stroke="#16796F" stroke-width="3"/>
+  <path d="M71 273l6 6 12-14" stroke="#16796F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="269" fill="#16211E" font-family="Arial, sans-serif" font-size="26" font-weight="800">1</text>
+  <text x="116" y="292" fill="#64716C" font-family="Arial, sans-serif" font-size="14">Due today</text>
+
+  <rect x="42" y="328" width="336" height="86" rx="8" fill="white" stroke="#E2E6DC"/>
+  <rect x="58" y="350" width="42" height="42" rx="8" fill="#6E5BBD" opacity="0.12"/>
+  <path d="M67 378h24M82 363l11 15-11 15" stroke="#6E5BBD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="367" fill="#16211E" font-family="Arial, sans-serif" font-size="26" font-weight="800">3</text>
+  <text x="116" y="390" fill="#64716C" font-family="Arial, sans-serif" font-size="14">Next 14 days</text>
+
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="700">
+    <rect x="42" y="436" width="48" height="34" rx="17" fill="#16796F"/>
+    <text x="61" y="458" fill="white">All</text>
+    <rect x="98" y="436" width="72" height="34" rx="17" fill="white" stroke="#D7DDD4"/>
+    <text x="119" y="458" fill="#24302C">Filter</text>
+    <rect x="178" y="436" width="78" height="34" rx="17" fill="white" stroke="#D7DDD4"/>
+    <text x="198" y="458" fill="#24302C">Service</text>
+    <rect x="264" y="436" width="82" height="34" rx="17" fill="white" stroke="#D7DDD4"/>
+    <text x="284" y="458" fill="#24302C">Vehicle</text>
+  </g>
+
+  <text x="42" y="514" fill="#16211E" font-family="Arial, sans-serif" font-size="23" font-weight="800">Reminders</text>
+  <rect x="318" y="489" width="60" height="38" rx="19" fill="#16796F"/>
+  <text x="342" y="514" fill="white" font-family="Arial, sans-serif" font-size="15" font-weight="800">Add</text>
+
+  <rect x="42" y="546" width="336" height="154" rx="8" fill="white" stroke="#E2E6DC"/>
+  <rect x="58" y="562" width="42" height="42" rx="8" fill="#CBE8E2"/>
+  <path d="M70 584h18M74 574h10M74 594h10" stroke="#0B625A" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="580" fill="#16211E" font-family="Arial, sans-serif" font-size="17" font-weight="800">Kitchen chimney filter</text>
+  <text x="112" y="604" fill="#64716C" font-family="Arial, sans-serif" font-size="13">Wash baffle filters and wipe grease</text>
+  <rect x="58" y="622" width="112" height="28" rx="8" fill="#C44536" opacity="0.10"/>
+  <text x="72" y="641" fill="#C44536" font-family="Arial, sans-serif" font-size="12" font-weight="800">1 day overdue</text>
+  <rect x="178" y="622" width="92" height="28" rx="8" fill="#64716C" opacity="0.10"/>
+  <text x="190" y="641" fill="#64716C" font-family="Arial, sans-serif" font-size="12" font-weight="800">Every 15 days</text>
+  <rect x="58" y="662" width="304" height="26" rx="13" fill="#16796F"/>
+  <text x="178" y="680" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="800">Mark done</text>
+
+  <rect x="42" y="716" width="336" height="132" rx="8" fill="white" stroke="#E2E6DC"/>
+  <rect x="58" y="732" width="42" height="42" rx="8" fill="#CBE8E2"/>
+  <path d="M79 741v24M67 753h24" stroke="#0B625A" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="750" fill="#16211E" font-family="Arial, sans-serif" font-size="17" font-weight="800">Daily essentials check</text>
+  <text x="112" y="774" fill="#64716C" font-family="Arial, sans-serif" font-size="13">Milk, vegetables, water, backups</text>
+  <rect x="58" y="792" width="84" height="28" rx="8" fill="#16796F" opacity="0.10"/>
+  <text x="72" y="811" fill="#16796F" font-family="Arial, sans-serif" font-size="12" font-weight="800">Due today</text>
+  <rect x="150" y="792" width="86" height="28" rx="8" fill="#64716C" opacity="0.10"/>
+  <text x="162" y="811" fill="#64716C" font-family="Arial, sans-serif" font-size="12" font-weight="800">Every 1 day</text>
+</svg>
